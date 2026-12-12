@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@netlify/database": "^2.0.4",
     "dotenv": "17.3.1",
     "drizzle-orm": "0.45.2",
     "hls.js": "^1.7.5",
